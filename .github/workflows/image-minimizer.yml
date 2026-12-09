@@ -35,7 +35,7 @@ jobs:
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          OPENAI_MODEL: gpt-5.4
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
         with:
           github-token: ${{ steps.app-token.outputs.token }}
           script: |
