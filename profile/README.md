@@ -1,8 +1,6 @@
 ## 👋 Welcome to Fossify!
 
-Fossify is a group of privacy-focused, open-source, and ad-free mobile apps. 
-
-It emerged as a fork of the [discontinued](https://github.com/SimpleMobileTools/General-Discussion/issues/241) SimpleMobileTools to continue its legacy, bringing simple and private tech to everyone.
+Fossify is a collection of privacy-focused, open-source, and ad-free mobile apps. 
 
 #### Get Involved
 - For issues affecting multiple apps, check out [general issues](https://github.com/FossifyOrg/General-Discussion/issues). 
